@@ -1,0 +1,2 @@
+# maxigamehub-guncelleme
+MaxiGameHub güncellemeleri
